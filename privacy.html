@@ -36,7 +36,7 @@
 <ul>
 <li><b>Email</b>: your email address, a display name you choose and a password (kept only as a secure hash by our sign-in provider).</li>
 <li><b>Google</b>: your Google account email and name as provided by Google.</li>
-<li><b>Mobile number</b> (where offered): your mobile number, used to send a one-time code by SMS through our sign-in provider's SMS partner. The number is used only to sign you in.</li>
+<li><b>Mobile number</b> (where offered): your mobile number, used to send a one-time code by SMS through our sign-in provider (Supabase) and its SMS partner (for example Twilio). The number is used only to sign you in and is never used for marketing.</li>
 <li>Sign-in, the family database and file storage are provided by <b>Supabase</b>. Data is visible only to the members of your family home, enforced by row level security.</li>
 </ul>
 
@@ -53,7 +53,7 @@
 <li><b>Open-Meteo</b> (weather): receives your site's coordinates or town name to return the forecast. Rahu Kalam and other timings are worked out on your phone.</li>
 <li><b>OpenStreetMap</b>: map pictures when you pick a site on the map, and turning a phone location into a place name (receives the coordinates).</li>
 <li><b>Paper to Digital</b>: the bill is read on your phone. The first time, the reading engine and language data are downloaded from jsDelivr, a public file server; after that it works offline. The photo and the text are not sent.</li>
-<li><b>Google Drive</b> (only if you connect it): backups and files you choose go to a "Home Build Planner" folder in your own Drive. The app can see only the files it created there.</li>
+<li><b>Google Drive</b> (only if you connect it): backups and files you choose go to a "Home Build Planner" folder in your own Drive. The app can see only the files it created there. The Drive permission Google gives the app (an access token and a refresh token) is kept on your phone. The app asks Google how long the access token is still valid. If our Drive refresh service is switched on, the refresh token is sent over an encrypted connection to our server function only to get a new Drive permission from Google; it is not stored or logged there.</li>
 <li><b>Google Play</b>: the in-app rating request is shown by Google Play; we only learn that it was shown.</li>
 <li><b>WhatsApp, SMS, UPI, phone and websites</b>: buttons open those apps or sites (for example a bulk cement enquiry, a site report, a factory helpline or a government land-records site) with a message or link you review and send yourself. Those services have their own privacy policies.</li>
 <li><b>AI advisor</b> (only if available and you use it): a short project summary (amounts, trades, phases and dates; never photos or documents) is sent to the AI service you set up, only when you tap Ask. Your key stays on your phone.</li>
